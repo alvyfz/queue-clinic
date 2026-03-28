@@ -1,0 +1,95 @@
+{
+  "routes": [
+    {
+      "title": "Beranda",
+      "key": "dashboard",
+      "routes": [
+        {
+          "key": "dashboard-overview",
+          "title": "Beranda",
+          "path": "/admin"
+        },
+        {
+          "key": "contents",
+          "title": "Manajemen Konten",
+          "path": "/admin/content"
+        }
+      ]
+    },
+    {
+      "key": "products",
+      "title": "Produk",
+      "routes": [
+        {
+          "key": "products-categories",
+          "title": "Kategori Produk",
+          "path": "/admin/category"
+        },
+        {
+          "key": "products-sub-category",
+          "title": "Sub Kategori Produk",
+          "path": "/admin/sub-category"
+        },
+        {
+          "key": "products-management",
+          "title": "Manajemen Produk",
+          "path": "/admin/product"
+        },
+        {
+          "key": "transaction-management",
+          "title": "Manajemen Transaksi",
+          "path": "/admin/transaction"
+        }
+      ]
+    },
+    {
+      "title": "Akun",
+      "key": "account",
+      "routes": [
+        {
+          "key": "account-management",
+          "title": "Manajemen Akun",
+          "path": "/admin/account"
+        }
+      ]
+    }
+  ],
+
+  "mobileRoutes": [
+    {
+      "key": "dashboard-overview",
+      "title": "Beranda",
+      "path": "/admin"
+    },
+    {
+      "key": "contents",
+      "title": "Manajemen Konten",
+      "path": "/admin/content"
+    },
+    {
+      "key": "products-categories",
+      "title": "Kategori Produk",
+      "path": "/admin/category"
+    },
+    {
+      "key": "products-sub-category",
+      "title": "Sub Kategori Produk",
+      "path": "/admin/sub-category"
+    },
+    {
+      "key": "products-management",
+      "title": "Manajemen Produk",
+      "path": "/admin/product"
+    },
+    {
+      "key": "account-management",
+      "title": "Manajemen Akun",
+      "path": "/admin/account"
+    },
+    {
+      "key": "transaction-management",
+      "title": "Manajemen Transaksi",
+      "path": "/admin/transaction"
+    }
+  ]
+}

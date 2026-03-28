@@ -1,0 +1,22 @@
+// Static validation messages for server-side validation
+export const validationMessages = {
+  required: 'Kolom ini wajib diisi',
+  invalid_email: 'Silakan masukkan alamat email yang valid',
+  invalid_phone: 'Silakan masukkan nomor telepon yang valid',
+  invalid_url: 'Silakan masukkan URL yang valid',
+  min_length: (count: number) => `Minimal ${count} karakter diperlukan`,
+  max_length: (count: number) => `Maksimal ${count} karakter diizinkan`,
+  min_value: (value: number) => `Nilai minimal adalah ${value}`,
+  max_value: (value: number) => `Nilai maksimal adalah ${value}`,
+  password_mismatch: 'Password tidak cocok',
+  invalid_format: 'Format tidak valid',
+  file_too_large: 'Ukuran file terlalu besar',
+  file_type_not_supported: 'Tipe file tidak didukung',
+  select_option: 'Silakan pilih salah satu opsi',
+  enter_value: 'Silakan masukkan nilai',
+  password_letter_number: 'Password harus mengandung huruf dan angka',
+  letters_only: 'Hanya boleh mengandung huruf dan spasi',
+  max_file_size: (size: number) => `Ukuran file maksimal adalah ${size} MB`,
+  slug_format: 'Slug hanya boleh mengandung huruf, angka, dan tanda hubung (-)',
+  price_invalid: 'Harga tidak valid',
+}
